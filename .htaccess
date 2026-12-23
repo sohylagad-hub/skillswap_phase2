@@ -1,0 +1,7 @@
+# SkillSwap - Apache settings (XAMPP reads this file automatically)
+Options -Indexes
+
+# A SQLite database file must never be downloadable.
+<FilesMatch "\.(sqlite|sqlite3|db|log)$">
+  Require all denied
+</FilesMatch>

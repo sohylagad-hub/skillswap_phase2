@@ -1,0 +1,2 @@
+# The SQLite database must never be downloadable over HTTP.
+Require all denied
